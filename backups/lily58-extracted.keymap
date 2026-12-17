@@ -1,0 +1,66 @@
+/* Extracted read-only from the live Lily58 using ZMK Studio RPC.
+ * Numeric parameters preserve exact HID usages, modifier bits and mouse values.
+ * Key bindings only: encoder bindings are not exposed by Studio.
+ */
+#include <behaviors.dtsi>
+
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+
+        layer_0 {
+            display-name = "Base";
+            bindings = <
+                &kp 0x00070029  &kp 0x0007001e  &kp 0x0007001f  &kp 0x00070020  &kp 0x00070021  &kp 0x00070022  &kp 0x00070023  &kp 0x00070024  &kp 0x00070025  &kp 0x00070026  &kp 0x00070027  &kp 0x0007002d
+                &kp 0x0007002b  &kp 0x00070014  &kp 0x0007001a  &kp 0x00070008  &kp 0x00070015  &kp 0x00070017  &kp 0x0007001c  &kp 0x00070018  &kp 0x0007000c  &kp 0x00070012  &kp 0x00070013  &kp 0x0007002e
+                &kp 0x000700e0  &kp 0x00070004  &kp 0x00070016  &kp 0x00070007  &kp 0x00070009  &kp 0x0007000a  &kp 0x0007000b  &kp 0x0007000d  &kp 0x0007000e  &kp 0x0007000f  &kp 0x00070033  &kp 0x00070034
+                &kp 0x000700e1  &kp 0x0007001d  &kp 0x0007001b  &kp 0x00070006  &kp 0x00070019  &kp 0x00070005  &kp 0x0007002f  &kp 0x00070030  &kp 0x00070011  &kp 0x00070010  &kp 0x00070036  &kp 0x00070037  &kp 0x00070038  &kp 0x000700e5
+                &kp 0x000700e2  &kp 0x000700e3  &mo 0x00000001  &kp 0x0007002c  &kp 0x00070028  &mo 0x00000002  &kp 0x0007002a  &kp 0x00070065
+            >;
+        };
+
+        layer_1 {
+            display-name = "Lower";
+            bindings = <
+                &kp 0x00070035  &bt 0x00000003 0x00000000  &bt 0x00000003 0x00000001  &bt 0x00000003 0x00000002  &bt 0x00000003 0x00000003  &bt 0x00000003 0x00000004  &studio_unlock  &trans  &trans  &trans  &trans  &kp 0x00070066
+                &kp 0x0007003a  &kp 0x0007003b  &kp 0x0007003c  &kp 0x0007003d  &kp 0x0007003e  &kp 0x0007003f  &kp 0x00070040  &kp 0x00070041  &kp 0x00070042  &kp 0x00070043  &kp 0x00070044  &kp 0x00070045
+                &trans  &kp 0x0207001e  &kp 0x0207001f  &kp 0x02070020  &kp 0x02070021  &kp 0x02070022  &kp 0x02070023  &kp 0x02070024  &kp 0x02070025  &kp 0x02070026  &kp 0x02070027  &kp 0x02070035
+                &kt 0x00070039  &trans  &trans  &trans  &trans  &trans  &trans  &bt 0x00000000 0x00000000  &trans  &kp 0x0007002d  &kp 0x0207002e  &kp 0x0207002f  &kp 0x02070030  &kp 0x02070031
+                &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        layer_2 {
+            display-name = "Raise";
+            bindings = <
+                &kp 0x02070035  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &kp 0x0007001e  &kp 0x0007001f  &kp 0x00070020  &kp 0x00070021  &kp 0x00070022  &kp 0x00070023  &kp 0x00070024  &kp 0x00070025  &kp 0x00070026  &kp 0x00070027  &trans
+                &kp 0x0007003a  &kp 0x0007003b  &kp 0x0007003c  &kp 0x0007003d  &kp 0x0007003e  &kp 0x0007003f  &trans  &kp 0x00070050  &kp 0x00070051  &kp 0x00070052  &kp 0x0007004f  &trans
+                &kp 0x00070040  &kp 0x00070041  &kp 0x00070042  &kp 0x00070043  &kp 0x00070044  &kp 0x00070045  &trans  &bt 0x00000004 0x00000000  &trans  &kp 0x0007004a  &kp 0x0007004e  &kp 0x0007004b  &kp 0x0007004d  &kp 0x00070031
+                &trans  &trans  &trans  &trans  &trans  &trans  &kp 0x0007004c  &trans
+            >;
+        };
+
+        layer_3 {
+            display-name = "Adjust";
+            bindings = <
+                &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        layer_4 {
+            display-name = "Extra";
+            bindings = <
+                &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &mmv 0x0000fda8  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &mmv 0xfda80000  &mmv 0x00000258  &mmv 0x02580000  &trans  &msc 0x0000fff6  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &msc 0x0000000a  &mkp 0x00000001  &mkp 0x00000002  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+    };
+};
